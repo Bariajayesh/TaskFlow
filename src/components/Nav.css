@@ -1,0 +1,47 @@
+.nav-rigth {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+}
+
+.nav-rigth h3 {
+    font-size: 20px;
+}
+
+.nav-date {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile,
+.cart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #475569;
+    background-color: var(--bg);
+    border: none;
+    border-radius: 50%;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.profile:hover,
+.cart:hover {
+    background-color: var(--primary-soft);
+    color: var(--primary);
+}
+
+@media (max-width: 500px) {
+    .nav-date {
+        display: none;
+    }
+}
